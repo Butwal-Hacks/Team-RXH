@@ -6,6 +6,7 @@ import Stories from './Components/Stories/Stories'
 import Therapist from './Components/Therapist/Therapist'
 import Comment from './Components/Container/Comments'
 import CreatePost from './Components/CreatePost/CreatePost'
+import SOSPage from './Components/SOS/SOSPage'
 
 function App() {
 
