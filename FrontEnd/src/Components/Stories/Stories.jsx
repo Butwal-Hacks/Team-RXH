@@ -1,8 +1,14 @@
 import React from 'react'
+import Container from '../Container/Container'
+import { posts } from '../assets/Data/Data'
 
 function Stories() {
   return (
-    <div>Stories</div>
+    <div>
+      {posts.map(post => (
+        <Container key={post.postId} {...post} />
+      ))}
+    </div>
   )
 }
 

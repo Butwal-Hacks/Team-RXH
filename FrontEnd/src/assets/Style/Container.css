@@ -1,0 +1,87 @@
+.Div{
+    background-color: white;
+    border-radius: 20px;
+    width: 100%;
+    box-shadow: 0px 0px 10px 1px rgba(45, 106, 106, 0.15);
+}
+
+.TopDiv{
+    display: flex;
+     align-items: center;
+    justify-content: space-between;
+    padding: 0.8rem 2rem;
+
+}
+
+.TopLeft{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.TopDiv > .TopLeft >.Icon{
+    background-color: rgba(45, 106, 106, 0.15);
+    color: #2d6a6a;
+    width: fit-content;
+    height: fit-content;
+    padding: 0.2em;
+    border-radius: 100px;
+}
+
+.UserData{
+    padding-left: 0.5em;
+}
+
+.UserName{
+    font-weight: 600;
+}
+
+.Time{
+font-size: small;
+color: grey;
+}
+
+.CategoryDiv{
+    padding: 0.3rem 0.7rem;
+    background-color:var(--LogoBg);
+    color: var(--primary-color);
+    font-weight: 600;
+    border-radius: 100px;
+}
+
+.MiddleDiv{
+    padding-inline: 2rem;
+    padding-bottom: 2rem;
+    padding-top: 0.5rem;
+    border-bottom: 1px solid rgba(45, 106, 106, 0.2);
+}
+
+.BottomDiv{
+    padding: 1rem;
+    display: flex;
+    gap: 1rem;
+    align-items: center;
+    padding-inline: 2rem;
+
+}
+.BottomDiv > .reaction{
+    background-color: rgb(219, 217, 217);
+    padding: 0.7rem;
+    display:flex ;
+    gap: 0.2rem;
+    border-radius: 100px;
+    border: none;
+    cursor: pointer;
+}
+
+.BottomDiv > .reaction:hover{
+    background-color: rgb(200, 198, 198);
+}
+
+.reaction > .Icon {
+    font-size: 1rem;
+    color: rgb(100, 100, 100);
+}
+
+.reaction > .Icon.active {
+    color: #2d6a6a;
+}
