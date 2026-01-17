@@ -1,0 +1,7 @@
+Fastapi
+pydantic
+sqlalchemy
+psycopg2
+bcrypt
+uvicorn
+python-jose 
