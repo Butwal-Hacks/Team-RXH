@@ -96,3 +96,79 @@
     margin-bottom: 1.5rem;
     border-left: 4px solid var(--primary-color);
 }
+
+/* Sentiment Warning */
+.sentiment-warning {
+    display: flex;
+    align-items: flex-start;
+    gap: 12px;
+    padding: 16px 20px;
+    background: linear-gradient(135deg, #fef2f2 0%, #fee2e2 100%);
+    border: 1px solid #fecaca;
+    border-radius: 12px;
+    margin-bottom: 20px;
+    animation: slideIn 0.3s ease-out;
+}
+
+@keyframes slideIn {
+    from {
+        opacity: 0;
+        transform: translateY(-10px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.sentiment-warning .warning-icon {
+    font-size: 20px;
+    flex-shrink: 0;
+}
+
+.sentiment-warning p {
+    margin: 0;
+    font-size: 14px;
+    color: #991b1b;
+    line-height: 1.5;
+}
+
+/* Comment Card with Delete Button */
+.comment-card {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    padding: 1rem;
+    background: #fff;
+    border: 1px solid #e0e0e0;
+    border-radius: 8px;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.05);
+    transition: all 0.3s ease;
+}
+
+.comment-card:hover {
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+}
+
+.comment-content {
+    flex: 1;
+    margin-right: 10px;
+}
+
+.delete-comment-btn {
+    background: none;
+    border: none;
+    color: #e74c3c;
+    font-size: 20px;
+    cursor: pointer;
+    padding: 5px 10px;
+    border-radius: 50%;
+    transition: all 0.3s ease;
+    opacity: 0.6;
+}
+
+.delete-comment-btn:hover {
+    background-color: #fee2e2;
+    opacity: 1;
+    transform: scale(1.1);
+}

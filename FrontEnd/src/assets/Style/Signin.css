@@ -1,17 +1,17 @@
-* {
-    transition: linear, 0.2s;
-
+*{
+    transition:linear,0.2s;
+    
 }
 
-.LogoImg {
-    color: var(--primary-color);
+.LogoImg{
+    color: var(--PrimaryColor);
     font-size: 3.5rem;
     background-color: rgba(45, 106, 106, 0.15);
     padding: 0.3rem;
     border-radius: 20px
 }
 
-.SignIn {
+.SignIn{
     margin: 10rem 5rem;
     display: flex;
     align-items: center;
@@ -19,7 +19,7 @@
     justify-content: center;
 }
 
-.FormContainer {
+.FormContainer{
     background-color: white;
     border-radius: 20px;
     padding: 2rem;
@@ -29,23 +29,22 @@
     align-items: center;
     justify-content: center;
 }
-
-.Holder {
+.Holder{
     display: flex;
     flex-direction: column;
     align-items: center;
     justify-content: center;
     gap: 0.8rem;
     /* width: 50%; */
-    padding-bottom: 2rem;
+    padding-bottom:  2rem;
     border-bottom: 0.1em solid rgba(45, 106, 106, 0.3);
 }
 
-.Holder>p {
+.Holder > p {
     color: gray;
 }
 
-.Holder>.BtnContainer {
+.Holder > .BtnContainer{
     background-color: rgb(223, 222, 222);
     /* padding: 1rem 5rem; */
     width: 23rem;
@@ -56,50 +55,45 @@
     border-radius: 100px;
     margin-top: 1.2rem;
 }
-
-.Holder>.BtnContainer>.btn {
+.Holder > .BtnContainer > .btn{
     background-color: rgb(223, 222, 222);
     border: none;
-    width: 50%;
+    width:50% ;
     height: 90%;
     border-radius: 100px;
     margin: 0.2rem;
     transition: ease-in-out;
-    transition-duration: 0.4s;
+    transition-duration: 0.4s;  
 }
-
-.Holder>.BtnContainer>.active {
+.Holder > .BtnContainer > .active{
     background-color: rgb(248, 248, 248);
 }
 
-.Holder>.InputContainer {
+.Holder > .InputContainer{
     display: flex;
     flex-direction: column;
 }
-
-.Holder>.InputContainer>label {
-    padding: 0.2rem;
+.Holder > .InputContainer >label{
+padding: 0.2rem;
 }
-
-.Holder>.InputContainer>input {
-    background-color: rgb(241, 240, 240, 0.3);
-    width: 28em;
+.Holder > .InputContainer > input{
+    background-color: rgb(241, 240, 240,0.3);
+    width: 28em   ;
     height: 3rem;
     padding: 1rem;
     border: 0.1em solid rgb(202, 202, 202);
     border-radius: 20px;
 }
-
-.Holder>.InputContainer>input:focus {
-    background-color: rgb(241, 240, 240, 0.3);
-    width: 28em;
+.Holder > .InputContainer > input:focus{
+    background-color: rgb(241, 240, 240,0.3);
+   width: 28em   ;
     height: 3rem;
     padding: 1rem;
-    outline: 1px solid var(--primary-color);
+    outline: 1px solid var(--PrimaryColor);
     border-radius: 20px;
 }
 
-.Holder>button {
+.Holder > button{
     width: 100%;
     height: 3rem;
     display: flex;
@@ -107,46 +101,39 @@
     align-items: center;
     gap: 0.5rem;
     color: white;
-    background-color: var(--primary-color);
+    background-color: var(--PrimaryColor);
     border: none;
     border-radius: 100px;
-    font-size: 1.2rem;
-    cursor: pointer;
+    font-size:1.2rem;
 }
-
-.Holder>button:hover {
-    background-color: var(--primary-dark);
-}
-
-.arrow {
+.arrow{
     font-size: 1.7rem;
     color: white;
 }
 
-.privacy {
+.privacy{
     padding: 1rem;
     display: flex;
     gap: 0.5rem;
 }
 
-.privacy>span>.shield {
+.privacy >span>  .shield{
     font-size: 1.5rem;
-    color: var(--primary-color);
+    color: var(--PrimaryColor);
 
 }
-
-.privacy>span>p {
+.privacy >span> p{
     color: grey;
 
 }
 
-.SignIn>p {
+.SignIn>p{
     color: gray;
     padding: 1rem;
 }
 
 .SignInSafety {
-    color: var(--primary-color);
+    color: var(--PrimaryColor);
     font-weight: bold;
     padding-inline-start: 0.2rem;
     text-decoration: none;
@@ -173,7 +160,7 @@
     border: 1px solid rgba(239, 68, 68, 0.3);
 }
 
-.Holder>button:disabled {
+.Holder > button:disabled {
     opacity: 0.7;
     cursor: not-allowed;
 }
