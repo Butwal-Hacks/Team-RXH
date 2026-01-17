@@ -1,4 +1,4 @@
-import React, { useState } from 'react';
+import React, { useEffect, useState } from 'react';
 import { useNavigate } from 'react-router-dom';
 import '../../assets/Style/CreatePost.css';
 
@@ -14,7 +14,7 @@ function CreatePost() {
         if (!description.trim() || !category.trim()) return;
 
         const newPost = {
-            postId: Date.now(), // Use timestamp as ID
+            postId: Date.now(),
             username: `Anonymous_${Math.random().toString(36).substring(2, 7)}`,
             timestamp: Date.now(),
             category: category,
@@ -25,17 +25,15 @@ function CreatePost() {
             comments: []
         };
 
-        // Get existing posts from localStorage
         const storedPosts = JSON.parse(localStorage.getItem('posts') || '[]');
         storedPosts.push(newPost);
         localStorage.setItem('posts', JSON.stringify(storedPosts));
 
-        // Reset form
         setDescription('');
         setCategory('');
 
-        // Reload to update posts
-        window.location.reload();
+        navigate('/stories');
+
     };
 
     return (
