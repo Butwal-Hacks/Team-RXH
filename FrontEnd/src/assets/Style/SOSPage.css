@@ -1,13 +1,11 @@
-/* SOS Page - Trauma-Informed Design */
-/* Soft pastel colors, calm UI, accessible typography */
 
-.sos-page {
-  min-height: 100vh;
-  background: linear-gradient(135deg, #f8f9fa 0%, #e8f4f8 50%, #f0e6f6 100%);
+
+.sos-page { 
+  background-color: var(--backgroundColor);
   font-family: 'Segoe UI', 'Roboto', 'Oxygen', sans-serif;
-  color: #2c3e50;
-  position: relative;
-  padding-bottom: 40px;
+  /* color: #2c3e50; */
+  /* position: relative; */
+  /* padding-bottom: 40px; */
 }
 
 /* Quick Exit Button */

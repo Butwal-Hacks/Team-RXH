@@ -16,13 +16,13 @@ function App() {
         <NavBar />
         <div className='Container'>
           <Routes >
-            <Route path="/" element={<CreatePost/>} />
             <Route path="/stories" >
               <Route index element={<Stories />} />
               <Route path=":postId/comments" element={<Comment />} />
               <Route path="createPost" element={<CreatePost />} />
             </Route>
             <Route path="/signin" element={<SignIn />} />
+            <Route path="/safety" element={<SOSPage />} />
           </Routes>
 
         </div>

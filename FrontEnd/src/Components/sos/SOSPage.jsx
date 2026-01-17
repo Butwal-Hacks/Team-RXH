@@ -1,5 +1,5 @@
 import React, { useState, useEffect } from 'react';
-import './SOSPage.css';
+import '../../assets/Style/SOSPage.css';
 
 function SOSPage() {
   const [selectedRegion, setSelectedRegion] = useState('nepal');
@@ -30,41 +30,25 @@ function SOSPage() {
     ],
   };
 
-  // Crisis keywords for AI detection
   const crisisKeywords = [
     'suicide', 'kill myself', 'end my life', 'want to die', 'self-harm', 'hurt myself',
     'abuse', 'being hit', 'violence', 'assault', 'rape', 'attacked', 'threatened',
     'scared', 'danger', 'help me', 'emergency', 'bleeding', 'injured', 'trapped'
   ];
 
-  // Quick exit function
-  const handleQuickExit = () => {
-    window.location.replace('https://www.google.com');
-  };
-
-  // Keyboard shortcut for quick exit (Escape key)
-  useEffect(() => {
-    const handleKeyDown = (e) => {
-      if (e.key === 'Escape') {
-        handleQuickExit();
-      }
-    };
-    window.addEventListener('keydown', handleKeyDown);
-    return () => window.removeEventListener('keydown', handleKeyDown);
-  }, []);
 
   // AI message analysis (simulated Gemini integration)
   const analyzeMessage = async () => {
     if (!aiMessage.trim()) return;
-    
+
     setIsAnalyzing(true);
-    
+
     // Simulate API delay
     await new Promise(resolve => setTimeout(resolve, 1500));
-    
+
     const lowerMessage = aiMessage.toLowerCase();
     const isCrisis = crisisKeywords.some(keyword => lowerMessage.includes(keyword));
-    
+
     if (isCrisis) {
       setShowCrisisAlert(true);
       setAiResponse({
@@ -77,18 +61,14 @@ function SOSPage() {
         message: "Thank you for sharing. It takes courage to reach out. Based on what you've described, you might find the resources below helpful. Remember, it's okay to ask for help, and there are people who care about your wellbeing."
       });
     }
-    
+
     setIsAnalyzing(false);
     setAiMessage(''); // Clear without storing
   };
 
   return (
     <div className="sos-page">
-      {/* Quick Exit Button */}
-      <button className="quick-exit-btn" onClick={handleQuickExit} title="Press ESC or click to exit quickly">
-        <span className="exit-icon">✕</span>
-        <span className="exit-text">Quick Exit</span>
-      </button>
+
 
       {/* Main Content */}
       <div className="sos-container">
@@ -107,13 +87,13 @@ function SOSPage() {
               <span className="btn-text">Emergency Hotline</span>
               <span className="btn-hint">Call for immediate help</span>
             </a>
-            
+
             <button className="safety-btn chat">
               <span className="btn-icon">💬</span>
               <span className="btn-text">Live Chat With Support</span>
               <span className="btn-hint">Talk to someone now</span>
             </button>
-            
+
             <button className="safety-btn resources" onClick={() => document.getElementById('resources').scrollIntoView({ behavior: 'smooth' })}>
               <span className="btn-icon">📚</span>
               <span className="btn-text">Crisis Help Resources</span>
@@ -126,9 +106,9 @@ function SOSPage() {
         <section className="region-section">
           <div className="region-selector">
             <label htmlFor="region">Select your region:</label>
-            <select 
-              id="region" 
-              value={selectedRegion} 
+            <select
+              id="region"
+              value={selectedRegion}
               onChange={(e) => setSelectedRegion(e.target.value)}
             >
               <option value="nepal">Nepal</option>
@@ -142,7 +122,7 @@ function SOSPage() {
         <section className="emergency-hotlines" id="hotlines">
           <h2>Emergency Hotlines</h2>
           <p className="section-subtitle">Free, confidential support available around the clock.</p>
-          
+
           <div className="hotlines-grid">
             {emergencyContacts[selectedRegion].map((contact, index) => (
               <div className="hotline-card" key={index}>
@@ -166,7 +146,7 @@ function SOSPage() {
         <section className="safe-guidance" id="resources">
           <h2>What To Do Right Now</h2>
           <p className="section-subtitle">Gentle guidance for difficult moments.</p>
-          
+
           <div className="guidance-cards">
             <div className="guidance-card danger">
               <div className="card-icon">🛡️</div>
@@ -179,7 +159,7 @@ function SOSPage() {
                 <li>Trust your instincts — if it feels wrong, leave</li>
               </ul>
             </div>
-            
+
             <div className="guidance-card overwhelmed">
               <div className="card-icon">🌸</div>
               <h3>If you feel overwhelmed</h3>
@@ -191,7 +171,7 @@ function SOSPage() {
                 <li>You don't have to figure everything out right now</li>
               </ul>
             </div>
-            
+
             <div className="guidance-card talk">
               <div className="card-icon">💙</div>
               <h3>If you need to talk immediately</h3>
@@ -210,7 +190,7 @@ function SOSPage() {
         <section className="ai-assistance">
           <h2>Tell Us How You're Feeling</h2>
           <p className="section-subtitle">Share what's on your mind. We'll guide you to the right resources.</p>
-          
+
           <div className="ai-box">
             <textarea
               value={aiMessage}
@@ -221,8 +201,8 @@ function SOSPage() {
             />
             <div className="ai-actions">
               <span className="char-count">{aiMessage.length}/500</span>
-              <button 
-                className="analyze-btn" 
+              <button
+                className="analyze-btn"
                 onClick={analyzeMessage}
                 disabled={!aiMessage.trim() || isAnalyzing}
               >
@@ -266,7 +246,7 @@ function SOSPage() {
               <p>
                 <strong>We Safe does not collect, store, or share any personal information.</strong>
                 <br /><br />
-                No names. No emails. No tracking. Your conversations here are completely anonymous and private. 
+                No names. No emails. No tracking. Your conversations here are completely anonymous and private.
                 We believe safety should come without surveillance.
               </p>
             </div>
@@ -276,7 +256,6 @@ function SOSPage() {
         {/* Footer */}
         <footer className="sos-footer">
           <p>Remember: It's okay to not be okay. Reaching out is a sign of strength. 💜</p>
-          <p className="footer-tip">Press <kbd>ESC</kbd> anytime to quickly exit this page.</p>
         </footer>
       </div>
     </div>

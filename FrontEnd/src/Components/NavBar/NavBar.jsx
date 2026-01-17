@@ -9,7 +9,7 @@ function NavBar() {
   return (
     <div className='NavBar'>
       <div className="LogoHolder">
-        <NavLink to="/" className='Logo'>
+        <NavLink to="/stories" className='Logo'>
           <MdOutlineShield className='LogoIcon' />
           <p className='LogoText'> We Safe</p>
         </ NavLink>
