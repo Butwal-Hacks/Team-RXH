@@ -2,8 +2,8 @@ import {NavLink} from 'react-router-dom'
 import '../../assets/Style/NavBar.css'
 import { IoCreate } from "react-icons/io5";
 import { MdOutlineShield } from "react-icons/md";
-const isLoggedIn = !!localStorage.getItem("Token");
-// const isLoggedIn = true;
+// const isLoggedIn = !!localStorage.getItem("Token");
+const isLoggedIn = true;
 
 function NavBar() {
   return (
@@ -18,7 +18,7 @@ function NavBar() {
         <NavLink to="/stories" className={({isActive})=>isActive? "active": ""}><li>Stories</li></NavLink>
         <NavLink to="/safety" className={({isActive})=>isActive? "active": ""}><li>Safety Center</li></NavLink>
        { (isLoggedIn) ? 
-        (<NavLink to="/stories/create" ><button className={"NavBarbtn"} >< IoCreate className='CreatePost' />Share Story</button></NavLink>) :
+        (<NavLink to="/stories/createPost" ><button className={"NavBarbtn"} >< IoCreate className='CreatePost' />Share Story</button></NavLink>) :
         ( <NavLink to="/signin"><button className={"NavBarbtn"} >Sign In</button></NavLink>)}
       </div>
     </div>

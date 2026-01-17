@@ -4,6 +4,7 @@ import SignIn from './Components/SignIn/SignIn'
 import "./assets/Style/App.css"
 import Stories from './Components/Stories/Stories'
 import Comment from './Components/Container/Comments'
+import CreatePost from './Components/CreatePost/CreatePost'
 
 function App() {
 
@@ -13,10 +14,11 @@ function App() {
         <NavBar />
         <div className='Container'>
           <Routes >
-            <Route path="/" element={<>Herolander</>} />
+            <Route path="/" element={<CreatePost/>} />
             <Route path="/stories" >
               <Route index element={<Stories />} />
               <Route path=":postId/comments" element={<Comment />} />
+              <Route path="createPost" element={<CreatePost />} />
             </Route>
             <Route path="/signin" element={<SignIn />} />
           </Routes>

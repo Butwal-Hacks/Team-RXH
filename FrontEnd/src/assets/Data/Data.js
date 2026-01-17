@@ -18,7 +18,7 @@ export const getTimeAgo = (timestamp) => {
     return `${months} month${months > 1 ? 's' : ''} ago`;
 };
 
-export const posts = [
+const defaultPosts = [
     {
         postId: 1,
         username: "Anonymous_7x9k2",
@@ -218,3 +218,19 @@ export const posts = [
         ]
     }
 ];
+
+// Load posts from localStorage or use defaults
+const loadPosts = () => {
+    const stored = localStorage.getItem('posts');
+    if (stored) {
+        try {
+            const parsed = JSON.parse(stored);
+            return [...defaultPosts, ...parsed];
+        } catch (e) {
+            return defaultPosts;
+        }
+    }
+    return defaultPosts;
+};
+
+export const posts = loadPosts();
