@@ -16,6 +16,7 @@ function App() {
         <NavBar />
         <div className='Container'>
           <Routes >
+            <Route path="/" element={<Stories />} />
             <Route path="/stories" >
               <Route index element={<Stories />} />
               <Route path=":postId/comments" element={<Comment />} />

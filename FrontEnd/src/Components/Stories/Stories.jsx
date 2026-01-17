@@ -1,12 +1,41 @@
-import React, { useState } from 'react'
-import { posts } from '../../assets/Data/Data'
+import React, { useState, useEffect } from 'react'
+import { posts as initialPosts } from '../../assets/Data/Data'
 import Container from '../Container/Container'
 import '../../assets/Style/Stories.css'
 
 function Stories() {
   const [activeFilter, setActiveFilter] = useState('All')
+  const [posts, setPosts] = useState(initialPosts)
 
   const categories = ['All', 'Anxiety', 'Depression', 'Self-Care', 'Stress', 'Loneliness', 'Recovery', 'Grief']
+
+  useEffect(() => {
+    const loadPosts = () => {
+      const stored = localStorage.getItem('posts')
+      if (stored) {
+        try {
+          const parsed = JSON.parse(stored)
+          setPosts([...initialPosts, ...parsed])
+        } catch (e) {
+          setPosts(initialPosts)
+        }
+      } else {
+        setPosts(initialPosts)
+      }
+    }
+
+    loadPosts()
+
+    const handleStorageChange = (e) => {
+      if (e.key === 'posts') {
+        loadPosts()
+      }
+    }
+
+    window.addEventListener('storage', handleStorageChange)
+
+    return () => window.removeEventListener('storage', handleStorageChange)
+  }, [])
 
   let filteredPosts = []
   if (activeFilter === 'All') {
@@ -30,7 +59,7 @@ function Stories() {
           </button>
         ))}
       </div>
-      
+
       <div className="PostList">
         {filteredPosts.map(post => (
           <Container key={post.postId} {...post} />
