@@ -10,10 +10,10 @@ function App() {
   return (
     <>
     <Router>
-        {/* <NavBar /> */}
+        <NavBar />
           <div className='Container'>
         <Routes >
-          <Route path="/" element={<Therapist/>} />
+          <Route path="/" element={<>Herolander</>} />
           <Route path="/stories" element={<Stories />} />
           <Route path="/signin" element={<SignIn /> }/>
         </Routes>
