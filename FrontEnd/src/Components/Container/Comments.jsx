@@ -1,7 +1,7 @@
 import React, { useState } from 'react'
 import { useParams, Link } from 'react-router-dom'
 import { posts, getTimeAgo } from '../../assets/Data/Data'
-import './Comment.css'
+import '../../assets/Style/Comments.css'
 
 function PostComments() {
     const { postId } = useParams()
@@ -74,5 +74,3 @@ function PostComments() {
 }
 
 export default PostComments
-
-// export default PostComments
