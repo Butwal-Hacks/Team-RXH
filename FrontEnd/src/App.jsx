@@ -3,7 +3,7 @@ import { BrowserRouter as Router, Routes, Route } from 'react-router-dom'
 import SignIn from './Components/SignIn/SignIn'
 import "./assets/Style/App.css"
 import Stories from './Components/Stories/Stories'
-import Container from './Components/Container/Container'
+import Comment from './Components/Container/Comments'
 
 function App() {
 
@@ -13,8 +13,11 @@ function App() {
         <NavBar />
         <div className='Container'>
           <Routes >
-            <Route path="/" element={<Container />} />
-            <Route path="/stories" element={<Stories />} />
+            <Route path="/" element={<>Herolander</>} />
+            <Route path="/stories" >
+              <Route index element={<Stories />} />
+              <Route path=":postId/comments" element={<Comment />} />
+            </Route>
             <Route path="/signin" element={<SignIn />} />
           </Routes>
 

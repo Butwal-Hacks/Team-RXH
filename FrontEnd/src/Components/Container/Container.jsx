@@ -115,10 +115,10 @@ function Container({postId, username, timestamp, category, description, initialH
             )}
           </button>
 
-          {/* <Link to={`/stories/${postId}/comments`} className="reaction">
+          <Link to={`/stories/${postId}/comments`} className="reaction comments">
             <FaRegComment className='Icon' />
             <p>{comments?.length || 0}</p>
-          </Link> */}
+          </Link>
         </div>
       </div>
     </div>

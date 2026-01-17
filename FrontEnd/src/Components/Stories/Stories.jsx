@@ -18,12 +18,12 @@ function Stories() {
   filteredPosts = [...filteredPosts].reverse()
 
   return (
-    <div className="stories-container">
+    <div className="StoriesContainer">
       <div className="filter">
         {categories.map(category => (
           <button
             key={category}
-            className={activeFilter === category ? 'filter-btn active' : 'filter-btn'}
+            className={`filter-btn${activeFilter === category ? ' active' : ''}`}
             onClick={() => setActiveFilter(category)}
           >
             {category}
@@ -31,7 +31,7 @@ function Stories() {
         ))}
       </div>
       
-      <div className="posts-list">
+      <div className="PostList">
         {filteredPosts.map(post => (
           <Container key={post.postId} {...post} />
         ))}
