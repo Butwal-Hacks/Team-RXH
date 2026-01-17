@@ -1,0 +1,397 @@
+.sos-page {
+  background-color: lightblue;
+  font-family: Arial, sans-serif;
+  color: black;
+  padding-bottom: 40px;
+}
+
+/* Quick Exit Button */
+.quick-exit-btn {
+  position: fixed;
+  top: 20px;
+  right: 20px;
+  padding: 10px 15px;
+  background-color: red;
+  color: white;
+  border: none;
+  cursor: pointer;
+}
+
+.quick-exit-btn:hover {
+  background-color: darkred;
+}
+
+.exit-icon {
+  font-size: 16px;
+}
+
+/* Main Container */
+.sos-container {
+  max-width: 1000px;
+  margin: 0 auto;
+  padding: 20px;
+}
+
+/* Header Section */
+.sos-header {
+  text-align: center;
+  margin-bottom: 30px;
+  padding: 20px;
+}
+
+.header-icon {
+  font-size: 40px;
+  margin-bottom: 10px;
+}
+
+.sos-header h1 {
+  font-size: 28px;
+  margin-bottom: 10px;
+}
+
+.header-subtitle {
+  font-size: 16px;
+  color: gray;
+}
+
+/* Immediate Safety Section */
+.immediate-safety {
+  margin-bottom: 40px;
+}
+
+.safety-buttons {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 15px;
+}
+
+.safety-btn {
+  padding: 20px;
+  background-color: white;
+  border: 1px solid gray;
+  text-align: center;
+  text-decoration: none;
+  color: black;
+  flex: 1;
+  min-width: 200px;
+}
+
+.safety-btn:hover {
+  background-color: lightgray;
+}
+
+.btn-icon {
+  font-size: 24px;
+  display: block;
+  margin-bottom: 5px;
+}
+
+.btn-text {
+  font-weight: bold;
+  margin-bottom: 5px;
+}
+
+.btn-hint {
+  font-size: 14px;
+  color: gray;
+}
+
+.emergency {
+  background-color: lightcoral;
+  border-color: red;
+}
+
+/* Region Selector */
+.region-section {
+  margin-bottom: 30px;
+}
+
+.region-selector {
+  text-align: center;
+}
+
+.region-selector label {
+  margin-right: 10px;
+}
+
+.region-selector select {
+  padding: 5px;
+}
+
+/* Emergency Hotlines */
+.emergency-hotlines {
+  margin-bottom: 40px;
+}
+
+.emergency-hotlines h2 {
+  text-align: center;
+  margin-bottom: 10px;
+}
+
+.section-subtitle {
+  text-align: center;
+  color: gray;
+  margin-bottom: 20px;
+}
+
+.hotlines-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 15px;
+}
+
+.hotline-card {
+  padding: 15px;
+  background-color: white;
+  border: 1px solid gray;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.hotline-info h3 {
+  margin: 0 0 5px 0;
+}
+
+.hotline-description {
+  font-size: 14px;
+  color: gray;
+  margin: 0 0 5px 0;
+}
+
+.hotline-availability {
+  font-size: 12px;
+  color: green;
+}
+
+.hotline-btn {
+  padding: 10px 15px;
+  background-color: blue;
+  color: white;
+  text-decoration: none;
+  border: none;
+  cursor: pointer;
+}
+
+.phone-icon {
+  margin-right: 5px;
+}
+
+/* Safe Guidance */
+.safe-guidance {
+  margin-bottom: 40px;
+}
+
+.safe-guidance h2 {
+  text-align: center;
+  margin-bottom: 10px;
+}
+
+.guidance-cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 15px;
+}
+
+.guidance-card {
+  padding: 15px;
+  background-color: white;
+  border: 1px solid gray;
+}
+
+.guidance-card h3 {
+  margin: 0 0 10px 0;
+}
+
+.guidance-card ul {
+  padding-left: 20px;
+}
+
+.guidance-card li {
+  margin-bottom: 5px;
+}
+
+.card-icon {
+  font-size: 24px;
+  margin-bottom: 10px;
+}
+
+.danger {
+  border-left: 4px solid red;
+}
+
+.overwhelmed {
+  border-left: 4px solid orange;
+}
+
+.talk {
+  border-left: 4px solid blue;
+}
+
+/* AI Assistance */
+.ai-assistance {
+  margin-bottom: 40px;
+}
+
+.ai-assistance h2 {
+  text-align: center;
+  margin-bottom: 10px;
+}
+
+.ai-box {
+  max-width: 500px;
+  margin: 0 auto;
+  padding: 20px;
+  background-color: white;
+  border: 1px solid gray;
+}
+
+.ai-box textarea {
+  width: 100%;
+  padding: 10px;
+  border: 1px solid gray;
+  resize: vertical;
+  margin-bottom: 10px;
+}
+
+.ai-actions {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.char-count {
+  font-size: 12px;
+  color: gray;
+}
+
+.analyze-btn {
+  padding: 8px 15px;
+  background-color: blue;
+  color: white;
+  border: none;
+  cursor: pointer;
+}
+
+.analyze-btn:disabled {
+  background-color: gray;
+  cursor: not-allowed;
+}
+
+/* Crisis Alert */
+.crisis-alert {
+  margin-top: 20px;
+  padding: 15px;
+  background-color: lightcoral;
+  border: 1px solid red;
+}
+
+.alert-header {
+  display: flex;
+  align-items: center;
+  margin-bottom: 10px;
+}
+
+.alert-icon {
+  font-size: 20px;
+  margin-right: 10px;
+}
+
+.crisis-alert h3 {
+  margin: 0;
+}
+
+.crisis-actions {
+  display: flex;
+  gap: 10px;
+  margin-top: 15px;
+}
+
+.crisis-btn {
+  padding: 10px 15px;
+  border: none;
+  cursor: pointer;
+  text-decoration: none;
+  display: inline-block;
+}
+
+.primary {
+  background-color: red;
+  color: white;
+}
+
+.secondary {
+  background-color: white;
+  color: black;
+  border: 1px solid gray;
+}
+
+/* AI Response */
+.ai-response {
+  margin-top: 20px;
+  padding: 15px;
+  background-color: lightgreen;
+  border: 1px solid green;
+}
+
+.response-icon {
+  font-size: 20px;
+  margin-bottom: 10px;
+}
+
+/* Privacy Section */
+.privacy-section {
+  margin-bottom: 40px;
+}
+
+.privacy-card {
+  max-width: 600px;
+  margin: 0 auto;
+  padding: 20px;
+  background-color: white;
+  border: 1px solid gray;
+  text-align: center;
+}
+
+.privacy-icon {
+  font-size: 40px;
+  margin-bottom: 15px;
+}
+
+.privacy-content h3 {
+  margin: 0 0 15px 0;
+}
+
+.privacy-content p {
+  line-height: 1.5;
+}
+
+/* Footer */
+.sos-footer {
+  text-align: center;
+  padding: 20px;
+  background-color: lightgray;
+}
+
+.sos-footer p {
+  margin: 0;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .sos-container {
+    padding: 10px;
+  }
+
+  .safety-buttons {
+    flex-direction: column;
+  }
+
+  .hotlines-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .guidance-cards {
+    grid-template-columns: 1fr;
+  }
+}
