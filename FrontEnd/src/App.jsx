@@ -5,6 +5,7 @@ import "./assets/Style/App.css"
 import Stories from './Components/Stories/Stories'
 import Therapist from './Components/Therapist/Therapist'
 import Comment from './Components/Container/Comments'
+import SOSPage from './Components/SOS/SOSPage'
 
 function App() {
 
@@ -20,6 +21,8 @@ function App() {
             <Route path=":postId/comments" element={<Comment />} />
           </Route>
           <Route path="/signin" element={<SignIn /> }/>
+          <Route path="/sos" element={<SOSPage />} />
+          <Route path="/therapist" element={<Therapist />} />
         </Routes>
 
         </div>
