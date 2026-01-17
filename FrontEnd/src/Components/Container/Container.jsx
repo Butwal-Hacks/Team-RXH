@@ -4,7 +4,7 @@ import "../../assets/Style/Container.css"
 import { RiUser3Fill } from "react-icons/ri";
 import { FaRegHeart, FaHeart, FaSadTear, FaRegSadTear, FaHandHoldingHeart, FaRegComment } from "react-icons/fa";
 import { LuHandHeart } from "react-icons/lu";
-import { getTimeAgo } from '../assets/Data/Data';
+import { getTimeAgo } from '../../assets/Data/Data';
 
 function Container({postId, username, timestamp, category, description, initialHeart, initialCare, initialSad, initialUserReaction, comments }) {
   const [heart, setHeart] = useState(initialHeart || 0)
