@@ -4,22 +4,26 @@ import SignIn from './Components/SignIn/SignIn'
 import "./assets/Style/App.css"
 import Stories from './Components/Stories/Stories'
 import Therapist from './Components/Therapist/Therapist'
+import Comment from './Components/Container/Comments'
 
 function App() {
 
   return (
     <>
-    <Router>
+      <Router>
         <NavBar />
           <div className='Container'>
         <Routes >
           <Route path="/" element={<>Herolander</>} />
-          <Route path="/stories" element={<Stories />} />
+          <Route path="/stories" >
+            <Route index element={<Stories />} />
+            <Route path=":postId/comments" element={<Comment />} />
+          </Route>
           <Route path="/signin" element={<SignIn /> }/>
         </Routes>
 
-          </div>
-    </Router>
+        </div>
+      </Router>
     </>
   )
 }

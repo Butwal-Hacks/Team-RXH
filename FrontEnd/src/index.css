@@ -1,0 +1,24 @@
+:root {
+    --primary-color: #207722;
+    --primary-dark: #135014;
+    --font-color: #333333;
+    --LogoBg: rgb(116, 236, 132, 0.4);
+    --backgroundColor: rgb(224, 224, 224);
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    background-color: var(--backgroundColor);
+}
+
+.Container {
+    padding-top: 60px;
+    padding-inline: 20rem;
+
+}
