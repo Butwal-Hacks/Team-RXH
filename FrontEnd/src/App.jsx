@@ -24,6 +24,7 @@ function App() {
             </Route>
             <Route path="/signin" element={<SignIn />} />
             <Route path="/safety" element={<SOSPage />} />
+            <Route path="/therapist" element={<Therapist />} />
           </Routes>
 
         </div>

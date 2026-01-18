@@ -17,6 +17,7 @@ function NavBar() {
       <div className="Links">
         <NavLink to="/stories" className={({isActive})=>isActive? "active": ""}><li>Stories</li></NavLink>
         <NavLink to="/safety" className={({isActive})=>isActive? "active": ""}><li>Safety Center</li></NavLink>
+        <NavLink to="/therapist" className={({isActive})=>isActive? "active": ""}><li>Therapist</li></NavLink>
        { (isLoggedIn) ? 
         (<NavLink to="/stories/createPost" ><button className={"NavBarbtn"} >< IoCreate className='CreatePost' />Share Story</button></NavLink>) :
         ( <NavLink to="/signin"><button className={"NavBarbtn"} >Sign In</button></NavLink>)}
