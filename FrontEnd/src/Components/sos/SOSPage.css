@@ -1,0 +1,381 @@
+/* Simple SOS Page Styles */
+
+.sos-page {
+  min-height: 100vh;
+  background: #f5f5f5;
+  padding: 20px;
+}
+
+.sos-container {
+  max-width: 800px;
+  margin: 0 auto;
+}
+
+/* Header */
+.sos-header {
+  text-align: center;
+  margin-bottom: 30px;
+  padding: 20px;
+}
+
+.sos-header h1 {
+  font-size: 24px;
+  color: #333;
+  margin-bottom: 10px;
+}
+
+.sos-header p {
+  color: #666;
+  font-size: 16px;
+}
+
+/* Quick Actions */
+.quick-actions {
+  display: flex;
+  gap: 15px;
+  margin-bottom: 30px;
+  flex-wrap: wrap;
+}
+
+.action-btn {
+  flex: 1;
+  min-width: 150px;
+  padding: 20px;
+  border: none;
+  border-radius: 10px;
+  font-size: 16px;
+  font-weight: bold;
+  cursor: pointer;
+  text-align: center;
+  text-decoration: none;
+  display: block;
+}
+
+.action-btn.call {
+  background: #ffebee;
+  color: #c62828;
+  border: 2px solid #ef9a9a;
+}
+
+.action-btn.chat {
+  background: #e3f2fd;
+  color: #1565c0;
+  border: 2px solid #90caf9;
+}
+
+.action-btn.help {
+  background: #e8f5e9;
+  color: #2e7d32;
+  border: 2px solid #a5d6a7;
+}
+
+.action-btn:hover {
+  opacity: 0.9;
+}
+
+/* Region Box */
+.region-box {
+  background: white;
+  padding: 15px 20px;
+  border-radius: 10px;
+  margin-bottom: 30px;
+  display: flex;
+  align-items: center;
+  gap: 15px;
+}
+
+.region-box label {
+  font-weight: bold;
+  color: #333;
+}
+
+.region-box select {
+  padding: 10px 15px;
+  border: 1px solid #ddd;
+  border-radius: 5px;
+  font-size: 16px;
+  flex: 1;
+  max-width: 200px;
+}
+
+/* Hotlines Section */
+.hotlines-section {
+  background: white;
+  padding: 25px;
+  border-radius: 10px;
+  margin-bottom: 30px;
+}
+
+.hotlines-section h2 {
+  font-size: 20px;
+  color: #333;
+  margin-bottom: 20px;
+}
+
+.hotlines-list {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.hotline-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px;
+  background: #fafafa;
+  border-radius: 8px;
+  border: 1px solid #eee;
+}
+
+.hotline-details {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+}
+
+.hotline-details strong {
+  color: #333;
+  font-size: 16px;
+}
+
+.hotline-details span {
+  color: #666;
+  font-size: 14px;
+}
+
+.call-btn {
+  background: #4a7c59;
+  color: white;
+  padding: 10px 20px;
+  border-radius: 20px;
+  text-decoration: none;
+  font-weight: bold;
+  font-size: 14px;
+}
+
+.call-btn:hover {
+  background: #3d6649;
+}
+
+/* Guidance Section */
+.guidance-section {
+  margin-bottom: 30px;
+}
+
+.guidance-section h2 {
+  font-size: 20px;
+  color: #333;
+  margin-bottom: 20px;
+  text-align: center;
+}
+
+.guidance-list {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 20px;
+}
+
+.guidance-item {
+  background: white;
+  padding: 20px;
+  border-radius: 10px;
+  border: 1px solid #eee;
+}
+
+.guidance-item h3 {
+  font-size: 16px;
+  color: #333;
+  margin-bottom: 15px;
+}
+
+.guidance-item ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.guidance-item li {
+  padding: 8px 0;
+  color: #555;
+  font-size: 14px;
+  border-bottom: 1px solid #f0f0f0;
+}
+
+.guidance-item li:last-child {
+  border-bottom: none;
+}
+
+/* Message Section */
+.message-section {
+  background: white;
+  padding: 25px;
+  border-radius: 10px;
+  margin-bottom: 30px;
+}
+
+.message-section h2 {
+  font-size: 20px;
+  color: #333;
+  margin-bottom: 10px;
+}
+
+.message-section > p {
+  color: #666;
+  margin-bottom: 15px;
+  font-size: 14px;
+}
+
+.message-section textarea {
+  width: 100%;
+  padding: 15px;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  font-size: 16px;
+  font-family: inherit;
+  resize: vertical;
+  margin-bottom: 15px;
+}
+
+.message-section textarea:focus {
+  outline: none;
+  border-color: #667eea;
+}
+
+.submit-btn {
+  background: #667eea;
+  color: white;
+  padding: 12px 30px;
+  border: none;
+  border-radius: 8px;
+  font-size: 16px;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+.submit-btn:hover {
+  background: #5a6fd6;
+}
+
+.submit-btn:disabled {
+  background: #ccc;
+  cursor: not-allowed;
+}
+
+/* Response Box */
+.response-box {
+  margin-top: 20px;
+  padding: 20px;
+  border-radius: 10px;
+}
+
+.response-box.crisis {
+  background: #ffebee;
+  border: 1px solid #ef9a9a;
+}
+
+.response-box.support {
+  background: #e8f5e9;
+  border: 1px solid #a5d6a7;
+}
+
+.response-box strong {
+  display: block;
+  font-size: 16px;
+  margin-bottom: 10px;
+  color: #333;
+}
+
+.response-box p {
+  color: #555;
+  margin-bottom: 15px;
+  font-size: 14px;
+}
+
+.emergency-call {
+  display: inline-block;
+  background: #c62828;
+  color: white;
+  padding: 10px 25px;
+  border-radius: 8px;
+  text-decoration: none;
+  font-weight: bold;
+  margin-right: 10px;
+}
+
+.close-btn {
+  background: transparent;
+  border: 1px solid #999;
+  padding: 8px 20px;
+  border-radius: 5px;
+  cursor: pointer;
+  color: #666;
+}
+
+.close-btn:hover {
+  background: #f0f0f0;
+}
+
+/* Privacy Note */
+.privacy-note {
+  background: #f0f4f8;
+  padding: 20px;
+  border-radius: 10px;
+  margin-bottom: 30px;
+  text-align: center;
+}
+
+.privacy-note strong {
+  display: block;
+  color: #333;
+  margin-bottom: 10px;
+}
+
+.privacy-note p {
+  color: #666;
+  font-size: 14px;
+  margin: 0;
+}
+
+/* Footer */
+.sos-footer {
+  text-align: center;
+  padding: 20px;
+  color: #666;
+}
+
+.sos-footer p {
+  margin: 0;
+  font-size: 14px;
+}
+
+/* Mobile */
+@media (max-width: 600px) {
+  .quick-actions {
+    flex-direction: column;
+  }
+
+  .action-btn {
+    min-width: 100%;
+  }
+
+  .hotline-item {
+    flex-direction: column;
+    gap: 10px;
+    text-align: center;
+  }
+
+  .call-btn {
+    width: 100%;
+    text-align: center;
+  }
+
+  .region-box {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .region-box select {
+    max-width: 100%;
+  }
+}
